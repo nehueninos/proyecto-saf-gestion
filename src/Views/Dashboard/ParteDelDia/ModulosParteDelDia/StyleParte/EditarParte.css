@@ -1,0 +1,37 @@
+.inputEditParte input {
+  display: inline-block;
+  margin-top: 5px;
+  width: 20%;
+  cursor: pointer;
+  padding: 7px 10px;
+  outline: 0;
+  border: 0;
+  border-radius: 0;
+  background: #f0f0f0;
+  color: #383838;
+  font-size: 15px;
+  font-family: "Quicksand", sans-serif;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  position: relative;
+  transition: all 0.25s ease;
+}
+
+.inputEditParte textarea {
+  display: inline-block;
+  margin-top: 5px;
+  width: 40%;
+  cursor: pointer;
+  padding: 7px 10px;
+  outline: 0;
+  border: 0;
+  border-radius: 0;
+  background: #f0f0f0;
+  color: #383838;
+  font-size: 15px;
+  font-family: "Quicksand", sans-serif;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  position: relative;
+  transition: all 0.25s ease;
+}

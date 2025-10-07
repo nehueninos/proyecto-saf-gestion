@@ -1,0 +1,146 @@
+.emp-profileSaf{
+    padding: 3%;
+    margin-top: 3%;
+    margin-bottom: 3%;
+    border-radius: 0.5rem;
+    background: #fff;
+}
+.profileSaf-img{
+    text-align: center;
+    
+}
+.profileSaf-img img{
+    display: block;
+    width: 100%;
+    height: 200px;
+    -o-object-fit: cover;
+       object-fit: cover;
+    border-radius:40px 40px 0px 0px;
+}
+.file-selectSaf {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+  }
+  
+  .file-selectSaf::before {
+    background-color: #2088e9;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+    content: 'Cambiar Foto'; /* testo por defecto */
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    cursor: pointer;
+  }
+  
+  .file-selectSaf input[type="file"] {
+    opacity: 0;
+    width: 200px;
+    height: 32px;
+    display: inline-block;
+    cursor: pointer;
+  }
+  
+  #src-file1::before {
+    content: 'Cambiar Foto';
+    cursor: pointer;
+  }
+.profileSaf-head h5{
+    color: #333;
+}
+.profileSaf-head h6{
+    color: #0062cc;
+}
+.profileSaf-edit-btn{
+    background-color: #55a0f0;
+    color: #ffffff;
+    cursor: pointer;
+}
+.profileSaf-edit-btn-cerrar{
+    background-color: #c24f2d;
+    color: #ffffff;
+    cursor: pointer;
+}
+.profileSaf-edit-btn:hover{
+    background-color: #28d6e2;
+    color: #ffffff;
+    cursor: pointer;
+}
+.profileSaf-edit-btn-cerrar:hover{
+    background-color: #8d1505;
+    color: #ffffff;
+    cursor: pointer;
+}
+.proile-rating{
+    font-size: 12px;
+    color: #818182;
+    margin-top: 5%;
+}
+.proile-rating span{
+    color: #495057;
+    font-size: 15px;
+    font-weight: 600;
+}
+.profileSaf-head .nav-tabs{
+    margin-bottom:5%;
+}
+.profileSaf-head .nav-tabs .nav-link{
+    font-weight:600;
+    border: none;
+}
+.profileSaf-head .nav-tabs .nav-link.active{
+    border: none;
+    border-bottom:2px solid #0062cc;
+}
+.profileSaf-work{
+    padding: 14%;
+}
+.profileSaf-work p{
+    font-size: 12px;
+    color: #818182;
+    font-weight: 600;
+    margin-top: 10%;
+}
+.profileSaf-work a{
+    text-decoration: none;
+    color: #495057;
+    font-weight: 600;
+    font-size: 14px;
+}
+.profileSaf-work ul{
+    list-style: none;
+}
+.profileSaf-tab label{
+    font-weight: 600;
+}
+.profileSaf-tab p{
+    font-weight: 600;
+    color: #0062cc;
+}
+
+.inputDivPerfil input{
+    display: inline-block;
+	width: 100%;
+	cursor: pointer;
+  	padding: 7px 10px;
+  	height: 42px;
+  	outline: 0; 
+  	border: 0;
+	border-radius: 0;
+	background: #f0f0f0;
+	color: #383838;
+	font-size: 1em;
+	color: #383838;
+	font-family: 
+	'Quicksand', sans-serif;
+	border:2px solid rgba(0,0,0,0.2);
+    border-radius: 12px;
+    position: relative;
+    transition: all 0.25s ease;
+}
